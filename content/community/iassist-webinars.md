@@ -44,7 +44,7 @@ Heather Charlotte Owen, Data Librarian at the University of Rochester.
 This webinar is brought to you by the IASSIST Professional Development Committee. The webinar will be recorded and made available on the IASSIST Youtube Channel. Slides and the recording will also be linked from the IASSIST webpage.
 
 <!--
-#### December 11 | Advancing Social Science and Health Research through Harmonization and Transparency: An Overview of IPUMS Data and Resources
+#### November 11 | Advancing Social Science and Health Research through Harmonization and Transparency: An Overview of IPUMS Data and Resources
 
 IPUMS democratizes access to the world's population data by making them interoperable and comparable across time and space, and disseminating harmonized data and integrated documentation free of charge. Through harmonization, IPUMS provides the research community with a common starting point for their analyses. The IPUMS online data access system allows users to build customized datasets that include only the samples and variables they need. This webinar will begin with a brief overview of the IPUMS data collections, demonstrate how to use the data access system to explore data availability and create a customized data extract, and highlight key resources for appropriately documenting the dataset provenance to ensure appropriate citation.
 
@@ -57,6 +57,17 @@ IPUMS democratizes access to the world's population data by making them interope
 -->
 
 ### Most recent webinar recordings
+
+
+#### Advancing Social Science and Health Research through Harmonization and Transparency: An Overview of IPUMS Data and Resources
+
+Kari Williams <br /> [Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>]()
+
+IPUMS democratizes access to the world's population data by making them interoperable and comparable across time and space, and disseminating harmonized data and integrated documentation free of charge. Through harmonization, IPUMS provides the research community with a common starting point for their analyses. The IPUMS online data access system allows users to build customized datasets that include only the samples and variables they need. This webinar will begin with a brief overview of the IPUMS data collections, demonstrate how to use the data access system to explore data availability and create a customized data extract, and highlight key resources for appropriately documenting the dataset provenance to ensure appropriate citation.
+
+{{< youtube zJrEFzIvrXo >}}
+
+<br />
 
 #### Thanking World: Exploring Acknowledgments Patterns and Support Systems in Dissertations 
 
@@ -78,19 +89,15 @@ Qualitative research is flexible and allows the researcher to deeply engage with
 
 <br />
 
-#### North of 49: Discovering Canadian Data Resources
 
-Alexandra Cooper, Kevin Manuel, Michael Steelworthy  <br /> [Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>](https://doi.org/10.5281/zenodo.19555906)
-
-The webinar introduces the Statistics Canada website and what is available on it and how to search and navigate the results for resources such as the Census of Population, geographic classifications, and statistics on representation. 
-
-{{< youtube 7E3XnnnHf4U >}}
-
-<br />
 
 ### Older webinar recordings
 
 #### 2026
+
+- [Qualitative wayfinding: Dissertation reflections on poststructural analysis of academic library value discourse <span class="fas fa-external-link-alt"></span>](https://www.youtube.com/watch?v=uS2PSn6Mv54) (Nicole Pagowsky)<br />([Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>](https://doi.org/10.5281/zenodo.20402555)
+
+- [North of 49: Discovering Canadian Data Resources <span class="fas fa-external-link-alt"></span>](https://www.youtube.com/watch?v=7E3XnnnHf4U) (Alexandra Cooper, Kevin Manuel, Michael Steelworthy)<br />([Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>](https://doi.org/10.5281/zenodo.19555906)
 
 - [Visual Methods for Multimodal Analysis: Expanding Critical Approaches to Qualitative Research <span class="fas fa-external-link-alt"></span>](https://www.youtube.com/watch?v=z0QUOhmME-Q) (Angela Wiseman, Marva Cappello, Jennifer D. Turner)<br />([Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>](https://doi.org/10.5281/zenodo.19234775))
 
