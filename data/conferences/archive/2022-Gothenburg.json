@@ -2243,9 +2243,9 @@
           ]
         },
         {
-          "title": "NSD DMP – towards a FAIR ecosystem for data management planning",
+          "title": "Sikt DMP – towards a FAIR ecosystem for data management planning",
           "abstract": "NSD - Norwegian Centre for Research Data - has recently released a set of integrated tools and services that are aimed at researchers and institutions, and will help them in making their data FAIR. The new portfolio of services consists of three new tools: a Data Management Plan tool, a Data Policy Manager, and a Data Management Plan Registry.  NSD Data Management Plan introduces new machine-actionable functionality with a built-in module that classifies data in terms of confidentiality and level of data security. The classification module provides policy recommendations for collecting, storing and archiving data based on the classification of data into either open (green), restricted/internal (yellow), confidential (red), or strictly confidential (black) categories. The DMP tool is integrated with the Data Policy Manager which allows institutions to design interactive and machine-readable policies that can be linked to internal and external systems as needed. The tool enables institutions to define their own policies for a wide variety of general and institution-specific storage services, data transfer applications and data collection tools. The institutionally defined policies will be integrated into the data classification module in the DMP tool. In addition, the Data Management Plan Registry will provide the institutions with access to and an overview of all shared project DMPs that are registered under their institution. The registry will provide information harvested from the DMPs and will include project description, information about data classification, data archiving, etc.  This portfolio of services will hopefully contribute to cultural change with respect to data FAIRness and is an initiation towards a broader national FAIR ecosystem for keeping research data as open as possible and as closed as necessary.",
-          "doi": "",
+          "doi": "10.5281/zenodo.6619773",
           "video": "",
           "presenters": [
             {
