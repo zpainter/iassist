@@ -18,7 +18,8 @@ Vancouver is a beautiful city with plenty of walking routes, parks and gardens, 
 
 [Google Map of Locations and Attractions for IASSIST 2027\.](https://www.google.com/maps/d/viewer?mid=1PyyQRBCZ8G0XmvsvlT244k6vcs3-fiI&usp=sharing) 
 
-<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1PyyQRBCZ8G0XmvsvlT244k6vcs3-fiI&ehbc=2E312F&noprof=1" width="640" height="480"></iframe>
+<iframe width="99%" height="500" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://www.google.com/maps/d/u/0/embed?mid=1PyyQRBCZ8G0XmvsvlT244k6vcs3-fiI&ehbc=2E312F&noprof=1" style="border: 1px solid black"></iframe><br/><small><a href="https://www.google.com/maps/d/viewer?mid=1PyyQRBCZ8G0XmvsvlT244k6vcs3-fiI&femb=1&ll=49.28397824691271%2C-123.17679619616364&z=13">View Larger Map</a></small>
+
 
 ### Local Attractions
 

@@ -74,7 +74,7 @@ All payments are in CAD dollars and are non-refundable. Exceptions for visa-requ
 
 ### Are the presentations recorded for later viewing?
 
-No, but some pre-recorded presentations may be shared later.
+No, but some pre-recorded presentations may be shared later with presentation slides.
 
 ### How do I add my presentation to the conference archive?
 

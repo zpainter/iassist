@@ -35,7 +35,7 @@ Possible topics include (but are not limited to):
 
 We request that submitters limit themselves to **one proposal per format type**.
 
-**The deadline for submissions is November 13, 2026.**
+**The deadline for submissions was November 13, 2026.**
 
 **Decisions** regarding submissions will be sent out in **early January 2027**.
 
@@ -47,13 +47,15 @@ See below for information about different presentation formats. Questions about 
 
 **The IASSIST Early Professional Fellows Program** supports data professionals from under-resourced institutions. It recognizes the value of new and innovative ideas from graduates and professionals new to data in the social sciences, who may not otherwise have the funding to travel.
 
-**Applications will close on November 13, 2026.** Please be aware that funding is not intended to cover the entire cost of attending the conference. Applicants submitting a paper for the conference will be given priority consideration for funding.
+**Applications closed on November 13, 2026.** Please be aware that funding is not intended to cover the entire cost of attending the conference. Applicants submitting a paper for the conference will be given priority consideration for funding.
 
 Please address questions about the Fellows Program to Fellows Committee Co-Chairs (Florio Arguillas and Robert Buwule) at fellows [ at ] iassistdata.org.
 
+<!--
 <br />
 <a class="btn btn-template-main" href="https://docs.google.com/forms/d/e/1FAIpQLSd_UZN2M7qBK71ucv1A3Vb0WdivmgVwD0_1-nQ7aN96bimOBA/viewform" target="_blank">Submit your Fellowship application <span class="fas fa-external-link-alt"></span></a>
 <br /><br />
+-->
 
 For information about traveling to Vancouver, check out the [conference website](.).
 
@@ -82,7 +84,7 @@ The Program Committee welcomes proposals for the following formats:
 Please use the online submission form on Openconf to submit your presentation proposal (below).
 
 <br />
-<a class="btn btn-template-main" href="https://www.openconf.org/iassist27/openconf.php" target="_blank">Submit your Proposal <span class="fas fa-external-link-alt"></span></a>
+<a class="btn btn-template-main" href="https://www.openconf.org/iassist27/openconf.php" target="_blank">Check your Submitted Proposal <span class="fas fa-external-link-alt"></span></a>
 <br /><br />
 
 All submissions should include the proposed title and an abstract. The abstract should be no longer than 300 words and written for a general audience. **NOTE:** Abstracts longer than 300 words will be returned to be shortened before being considered. Also, if the reviewers can't understand what a proposal is about, it will be rejected.
