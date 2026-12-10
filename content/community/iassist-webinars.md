@@ -19,9 +19,7 @@ On this page you will find links to the recordings and information on any webiar
 > See a [separate post for info about the individual events](/blog/2026/03/05/announcing-the-spring-2026-presentations-on-qualitative/). 
 -->
 
-<!--
 > No webinar registrations open at the moment.
--->
 
 #### December 8 | Funding Research, One Data Set at a Time: Creating a Data Set Grant Program
 
@@ -39,20 +37,20 @@ Heather Charlotte Owen, Data Librarian at the University of Rochester.
 
 **Time:** Tuesday, December 8, 2026, 11:00 AM Eastern
 
+<!--
 <a class="btn btn-template-main" href="https://us06web.zoom.us/meeting/register/PyrNJDiFREm0atn2aVitFA#/registration" title="" >Registration <span class="fas fa-external-link-alt"></span></a>
+-->
 
 This webinar is brought to you by the IASSIST Professional Development Committee. The webinar will be recorded and made available on the IASSIST Youtube Channel. Slides and the recording will also be linked from the IASSIST webpage.
 
 
-
 ### Most recent webinar recordings
-
 
 #### Advancing Social Science and Health Research through Harmonization and Transparency: An Overview of IPUMS Data and Resources
 
-Kari Williams <br /> [Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>]()
+Kari Williams <br /> [Webinar slides on Zenodo <span class="fas fa-external-link-alt"></span>](https://doi.org/10.5281/zenodo.24988343)
 
-IPUMS democratizes access to the world's population data by making them interoperable and comparable across time and space, and disseminating harmonized data and integrated documentation free of charge. Through harmonization, IPUMS provides the research community with a common starting point for their analyses. The IPUMS online data access system allows users to build customized datasets that include only the samples and variables they need. This webinar will begin with a brief overview of the IPUMS data collections, demonstrate how to use the data access system to explore data availability and create a customized data extract, and highlight key resources for appropriately documenting the dataset provenance to ensure appropriate citation.
+IPUMS democratizes access to the world's population data by making them interoperable and comparable across time and space, and disseminating harmonized data and integrated documentation free of charge.
 
 {{< youtube zJrEFzIvrXo >}}
 
@@ -66,9 +64,7 @@ Since the 1990s, research on acknowledgment sections in scientific papers has ga
 
 {{< youtube rp4odQRM8Iw >}}
 
-
 <br />
-
 
 
 ### Older webinar recordings
