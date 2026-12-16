@@ -71,7 +71,9 @@ We are grateful for our sponsors and want to thank them for their generous suppo
 
 Our sponsorship package describes this year's sponsorship opportunities and the benefits of supporting the IASSIST conference. For more information or to become a sponsor please contact Local Arrangments Committee co-chair Jeremy Buhler, [jeremy.buhler@ubc.ca](mailto:jeremy.buhler@ubc.ca).
 
-**&raquo; [IASSIST 2027 sponsorship package [PDF]](IASSIST_2027_Sponsor_Sheet.pdf)**
+**&raquo; [IASSIST 2027 sponsorship package [PDF]](/file/conferences/IASSIST_2027_Sponsor_Sheet.pdf)**
+
+<hr />
 
 ### Sponsorship tiers in brief
 
@@ -101,6 +103,7 @@ _All amounts are in Canadian Dollars._
 
 - **Logo** on the conference website
 
+<hr />
 
 ### Additional sponsorship opportunities
 
